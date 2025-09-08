@@ -419,47 +419,83 @@
                     </div>
                 </div>
             </section>
-            <!-- Section 9: Trial 7 - The Reflection Pool -->
+            <!-- Section 9: Trial 7 - The Reflection Pool (Improved) -->
             <section style="margin-bottom: 60px; padding: 40px 20px;" data-aos="fade-up">
                 <h2 style="color: #f44336; font-size: 2.2rem; margin-bottom: 40px; text-align: center;">Trial 7 – The Reflection Pool</h2>
-                <div style="max-width: 800px; margin: 0 auto; position: relative;" data-aos="fade-up" data-aos-delay="300">
-                    <div style="width: 500px; height: 500px; border-radius: 50%; background-color: #c8e6c9; margin: 0 auto; position: relative;">
-                        <div style="width: 150px; height: 150px; border-radius: 50%; background-color: white; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);"></div>
-                        <div style="position: absolute; top: 50px; left: 50%; transform: translateX(-50%);">
-                            <div style="display: flex; flex-direction: column; align-items: center;">
-                                <div style="width: 60px; height: 60px; background-color: white; display: flex; align-items: center; justify-content: center; border-radius: 50%; margin-bottom: 15px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);"><span style="font-size: 1.5rem;">👤</span></div>
-                                <div style="text-align: center; max-width: 180px;">
-                                    <h3 style="font-size: 1.1rem; margin-bottom: 5px;">Name check</h3>
-                                    <p style="font-size: 0.8rem; margin: 0;">Verify spelling is correct</p>
-                                </div>
-                            </div>
+                
+                <div style="display: flex; justify-content: center; align-items: center; padding: 20px;">
+                    <div style="position: relative; width: clamp(300px, 60vw, 550px); aspect-ratio: 1/1;" data-aos="zoom-in" data-aos-delay="300">
+                        <!-- Main Circle -->
+                        <div style="width: 100%; height: 100%; border-radius: 50%; background-color: #e0f2e9; display: flex; justify-content: center; align-items: center;">
                         </div>
-                        <div style="position: absolute; top: 50%; right: 50px; transform: translateY(-50%);">
-                            <div style="display: flex; flex-direction: column; align-items: center;">
-                                <div style="width: 60px; height: 60px; background-color: white; display: flex; align-items: center; justify-content: center; border-radius: 50%; margin-bottom: 15px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);"><span style="font-size: 1.5rem;">✉️</span></div>
-                                <div style="text-align: center; max-width: 180px;">
-                                    <h3 style="font-size: 1.1rem; margin-bottom: 5px;">Email review</h3>
-                                    <p style="font-size: 0.8rem; margin: 0;">Confirm address format</p>
-                                </div>
-                            </div>
+            
+                        <!-- Center Item -->
+                        <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 25%; height: 25%; background-color: white; border-radius: 50%; display: flex; justify-content: center; align-items: center; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+                             <span style="font-size: clamp(24px, 5vw, 40px);">⚓</span>
                         </div>
-                        <div style="position: absolute; bottom: 50px; left: 50%; transform: translateX(-50%);">
-                            <div style="display: flex; flex-direction: column; align-items: center;">
-                                <div style="width: 60px; height: 60px; background-color: white; display: flex; align-items: center; justify-content: center; border-radius: 50%; margin-bottom: 15px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);"><span style="font-size: 1.5rem;">⚓</span></div>
-                                <div style="text-align: center; max-width: 180px;">
-                                    <h3 style="font-size: 1.1rem; margin-bottom: 5px;">Recovery confirmation</h3>
-                                    <p style="font-size: 0.8rem; margin: 0;">Check backup email is entered</p>
-                                </div>
-                            </div>
+            
+                        <!-- Item positioning styles -->
+                        <style>
+                            .pool-item {
+                                position: absolute;
+                                display: flex;
+                                flex-direction: column;
+                                align-items: center;
+                                text-align: center;
+                                width: 30%;
+                                transform: translate(-50%, -50%);
+                            }
+                            .pool-icon {
+                                width: clamp(40px, 10vw, 60px);
+                                height: clamp(40px, 10vw, 60px);
+                                background-color: white;
+                                border-radius: 50%;
+                                display: flex;
+                                justify-content: center;
+                                align-items: center;
+                                margin-bottom: 15px;
+                                box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+                                font-size: clamp(20px, 4vw, 30px);
+                            }
+                            .pool-item h3 {
+                                font-size: clamp(14px, 2.5vw, 18px);
+                                margin: 0 0 5px 0;
+                                color: #333;
+                                font-weight: bold;
+                            }
+                            .pool-item p {
+                                font-size: clamp(12px, 2vw, 14px);
+                                margin: 0;
+                                color: #555;
+                            }
+                        </style>
+            
+                        <!-- Top Item (Name check) -->
+                        <div class="pool-item" style="top: 15%; left: 50%;">
+                            <div class="pool-icon"><span>👤</span></div>
+                            <h3>Name check</h3>
+                            <p>Verify spelling is correct</p>
                         </div>
-                        <div style="position: absolute; top: 50%; left: 50px; transform: translateY(-50%);">
-                            <div style="display: flex; flex-direction: column; align-items: center;">
-                                <div style="width: 60px; height: 60px; background-color: white; display: flex; align-items: center; justify-content: center; border-radius: 50%; margin-bottom: 15px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);"><span style="font-size: 1.5rem;">📅</span></div>
-                                <div style="text-align: center; max-width: 180px;">
-                                    <h3 style="font-size: 1.1rem; margin-bottom: 5px;">Birthday verification</h3>
-                                    <p style="font-size: 0.8rem; margin: 0;">Ensure date is accurate</p>
-                                </div>
-                            </div>
+                        
+                        <!-- Right Item (Email review) -->
+                        <div class="pool-item" style="top: 50%; left: 85%;">
+                            <div class="pool-icon"><span>✉️</span></div>
+                            <h3>Email review</h3>
+                            <p>Confirm address format</p>
+                        </div>
+                        
+                        <!-- Bottom Item (Recovery confirmation) -->
+                        <div class="pool-item" style="top: 85%; left: 50%;">
+                            <div class="pool-icon"><span>🛡️</span></div>
+                            <h3>Recovery confirmation</h3>
+                            <p>Check backup email is entered</p>
+                        </div>
+                        
+                        <!-- Left Item (Birthday verification) -->
+                        <div class="pool-item" style="top: 50%; left: 15%;">
+                            <div class="pool-icon"><span>📅</span></div>
+                            <h3>Birthday verification</h3>
+                            <p>Ensure date is accurate</p>
                         </div>
                     </div>
                 </div>
@@ -483,7 +519,7 @@
                                 <p style="font-size: 0.9rem; margin: 0;">Know what you're accepting</p>
                             </div>
                         </div>
-                        <div style="flex: 2; min-width: 350px; background-color: #c8e6c9; margin: 10px; padding: 30px; border-radius: 8px; display: flex; align-items: center;" data-aos="fade-up" data-aos-delay="500">
+                        <div style="flex: 2; min-width: 350px; background-color: #c8e6c9; margin: 10px; padding: 30px; border-radius: 8px; display: flex; align-items: center; justify-content: center;" data-aos="fade-up" data-aos-delay="500">
                             <div style="width: 60px; height: 60px; min-width: 60px; display: flex; align-items: center; justify-content: center; margin-right: 20px;"><span style="font-size: 1.8rem;">🤝</span></div>
                             <div>
                                 <h3 style="font-size: 1.3rem; margin-bottom: 5px;">Click "I Agree"</h3>
@@ -616,4 +652,6 @@
     </script>
 </body>
 </html>
+
+
 
